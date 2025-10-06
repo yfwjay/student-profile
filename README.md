@@ -6,3 +6,10 @@ Hello! My name is James Kabuga. I’m learning Git and GIthub Basics because I w
 - Learn Python. 
 - Build and deploy a real-world project.
 
+
+## Favorite Tech Tools
+- VS Code
+- Git & GitHub
+- Linux Terminal
+
+
